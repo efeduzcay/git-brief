@@ -1,4 +1,4 @@
-# git-brief ✨
+# git-brief  
 
 > **AI-powered GitHub Repository Summarizer** — point it at any public GitHub repo and get a concise, professional Markdown summary in seconds.
 
@@ -6,11 +6,11 @@
 
 ## Features
 
-- 🔍 **Fetches** repo description, language, full file tree, and README via the GitHub REST API
-- 🤖 **Summarizes** with Google Gemini: purpose, features, tech stack, structure & quick start
-- 🎨 **Rich CLI** with live spinners, colour output, and pretty Markdown rendering
-- 💾 **Save to file** with `--output summary.md`
-- 🔐 **Secure key management** via `.env` / environment variables
+-  **Fetches** repo description, language, full file tree, and README via the GitHub REST API
+-  **Summarizes** with Google Gemini: purpose, features, tech stack, structure & quick start
+-  **Rich CLI** with live spinners, colour output, and pretty Markdown rendering
+-  **Save to file** with `--output summary.md`
+-  **Secure key management** via `.env` / environment variables
 
 ---
 
@@ -33,8 +33,8 @@ cp .env.example .env
 
 | Variable | Required | Description |
 |---|---|---|
-| `GEMINI_API_KEY` | ✅ Yes | [Get one here](https://aistudio.google.com/app/apikey) |
-| `GITHUB_TOKEN` | ⬜ Optional | Raises GitHub rate limit 60 → 5 000 req/h |
+| `GEMINI_API_KEY` |  Yes | [Get one here](https://aistudio.google.com/app/apikey) |
+| `GITHUB_TOKEN` |  Optional | Raises GitHub rate limit 60 → 5 000 req/h |
 
 ### 3. Run
 
